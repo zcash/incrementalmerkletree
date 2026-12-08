@@ -7,6 +7,8 @@ and this project adheres to Rust's notion of
 
 ## Unreleased
 
+## [0.9.2] - 2026-12-07
+
 ### Fixed
 - `incrementalmerkletree::frontier` (under the `test-dependencies` feature):
   `NonEmptyFrontier::random_with_prior_subtree_roots` and
