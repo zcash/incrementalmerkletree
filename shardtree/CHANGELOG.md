@@ -7,6 +7,8 @@ and this project adheres to Rust's notion of
 
 ## [Unreleased]
 
+## [0.8.2] - 2026-12-07
+
 ### Added
 - `shardtree::LocatedPrunableTree::from_leaves`
 
